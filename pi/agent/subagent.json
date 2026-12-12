@@ -16,7 +16,7 @@
   },
   {
     "id": "xhigh",
-    "model": "openai-codex/gpt-6.2-astra",
+    "model": "openai-codex/gpt-6.3-astra",
     "thinking": "xhigh"
   }
 ]

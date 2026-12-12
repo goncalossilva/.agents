@@ -1,7 +1,7 @@
 {
   "lastChangelogVersion": "1.10.0",
   "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-6.2-astra",
+  "defaultModel": "gpt-6.3-astra",
   "defaultThinkingLevel": "xhigh",
   "autocompleteMaxVisible": 10,
   "editorPaddingX": 1,
@@ -13,7 +13,7 @@
   "hideThinkingBlock": false,
   "doubleEscapeAction": "tree",
   "enabledModels": [
-    "openai-codex/gpt-6.2-astra",
+    "openai-codex/gpt-6.3-astra",
     "openai-codex/gpt-6.2-sol"
   ],
   "transport": "auto",
@@ -23,5 +23,6 @@
   ],
   "terminal": {
     "showTerminalProgress": false
-  }
+  },
+  "radiusIntroShown": true
 }
