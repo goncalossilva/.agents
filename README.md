@@ -13,6 +13,7 @@ pi/agent/compaction.json          Model, thinking, and transport for compaction
 pi/agent/sandbox.json             Personal sandbox policy
 pi/agent/review.json              Review model and focus defaults
 pi/agent/subagent.json            Subagent model and thinking recommendations
+pi/agent/tool-display-mode.json   Display mode for tool output
 ```
 
 ## Install
